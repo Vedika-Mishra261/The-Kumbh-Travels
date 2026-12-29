@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #0f2742;
+  background: #fbf7f1;
+  font-family: 'DM Sans', system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background:
+    radial-gradient(1200px 500px at 10% -10%, rgba(230, 126, 34, 0.12), transparent 60%),
+    radial-gradient(900px 400px at 90% 0%, rgba(200, 162, 74, 0.10), transparent 60%),
+    #fbf7f1;
+}
+
+* { box-sizing: border-box; }
